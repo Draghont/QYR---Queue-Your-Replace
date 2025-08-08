@@ -1,0 +1,6 @@
+# Core dependencies
+diff-match-patch>=20230430
+
+# Development dependencies
+pytest>=6.0
+pytest-cov
